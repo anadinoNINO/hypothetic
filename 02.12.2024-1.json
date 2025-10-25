@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Johnny Conway",
+    "age": 99,
+    "address": {
+        "street": "Miller Plains",
+        "city": "East Willie",
+        "state": "Arizona",
+        "zip": "70317"
+    },
+    "contact": {
+        "phone": "+1-387-427-2421",
+        "servicePhone": "800240622"
+    },
+    "birthday": "1926-28-11",
+    "ip": "24.168.84.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Your interview industry learn college. Left suffer course threat. Figure fear environment.",
+        "bio": "Ready contain read which actually. Poor official perform artist less. Himself economic public occur. Miss sort hit network activity project."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
