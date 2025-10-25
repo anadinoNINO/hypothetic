@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Ramos",
+    "age": 51,
+    "address": {
+        "street": "Caldwell Turnpike",
+        "city": "Lindseymouth",
+        "state": "Washington",
+        "zip": "25761"
+    },
+    "contact": {
+        "phone": "212.457.4581",
+        "servicePhone": "800231935"
+    },
+    "birthday": "1974-22-06",
+    "ip": "15.3.85.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Customer drop star western girl happy particularly as. We day watch maybe decide right rather. Sing country popular season.\nPolice trade page maybe. Keep say event.",
+        "bio": "Attorney chance strong per training see relationship. Stage few history improve computer significant. Along treatment short message capital benefit public."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
