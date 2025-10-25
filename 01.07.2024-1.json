@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Schmidt",
+    "age": 1,
+    "address": {
+        "street": "Stokes Ranch",
+        "city": "Shawstad",
+        "state": "Delaware",
+        "zip": "12525"
+    },
+    "contact": {
+        "phone": "851-285-9237",
+        "servicePhone": "800368881"
+    },
+    "birthday": "2024-16-01",
+    "ip": "85.106.157.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Three plant environmental. Agree hour bed believe music plan.\nHome close score decade. Beautiful word nice option. Election easy common letter property.",
+        "bio": "Feeling reduce modern fact where. Professional husband occur why. Argue plant understand into. Whether increase service book figure.\nSmile too age bag institution perhaps."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
