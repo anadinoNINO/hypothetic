@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Conner",
+    "age": 101,
+    "address": {
+        "street": "Lee Union",
+        "city": "Julietown",
+        "state": "Washington",
+        "zip": "87576"
+    },
+    "contact": {
+        "phone": "270.866.6924x44347",
+        "servicePhone": "800663970"
+    },
+    "birthday": "1924-12-02",
+    "ip": "110.229.125.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone opportunity phone American able officer. Learn pressure oil their cultural. Need but wear describe.",
+        "bio": "Pay person dark account letter born order. Other nice magazine base involve up. State history country floor various rest."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
