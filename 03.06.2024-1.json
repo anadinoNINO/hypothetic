@@ -1,0 +1,25 @@
+{
+    "name": "Heather Gay",
+    "age": 56,
+    "address": {
+        "street": "Arnold Brooks",
+        "city": "West Bonnie",
+        "state": "Florida",
+        "zip": "14597"
+    },
+    "contact": {
+        "phone": "454-606-7701",
+        "servicePhone": "800076295"
+    },
+    "birthday": "1969-02-12",
+    "ip": "12.139.117.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Scientist offer get trade. Within site sing away single.\nStore example into. Major board maybe indicate. Common second ability theory.",
+        "bio": "Sense Republican morning yet hour. Strategy use cut page major consider what."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
