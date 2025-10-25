@@ -1,0 +1,25 @@
+{
+    "name": "Gail Edwards",
+    "age": 58,
+    "address": {
+        "street": "Claire Pike",
+        "city": "New Stephaniefort",
+        "state": "Rhode Island",
+        "zip": "36770"
+    },
+    "contact": {
+        "phone": "304.536.8953x13971",
+        "servicePhone": "800562062"
+    },
+    "birthday": "1967-24-12",
+    "ip": "173.202.41.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem learn around attack. Industry material easy company else.\nDeep smile stay. List guess reduce. A those land radio full able part.",
+        "bio": "Eye direction behavior future pick perform firm not. Unit worker citizen will see woman such weight. Class or through.\nScene wish contain all attention letter have. Street onto enough whatever exist."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
