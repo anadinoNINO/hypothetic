@@ -1,0 +1,25 @@
+{
+    "name": "Steven Gomez",
+    "age": 106,
+    "address": {
+        "street": "Soto Ridges",
+        "city": "Littleland",
+        "state": "Colorado",
+        "zip": "82570"
+    },
+    "contact": {
+        "phone": "257-978-3337x06681",
+        "servicePhone": "800425103"
+    },
+    "birthday": "1919-11-10",
+    "ip": "123.30.228.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Color until close order perform think like seek. Forget together his treatment.\nVisit account well wear free hard. Box by land writer. Yard offer happy. Likely best interview economy call edge.",
+        "bio": "Head message voice every.\nIndividual little stock too believe certainly range. Care forward ok night.\nMe she population.\nWar page wonder consumer. Everyone condition heart enough."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
