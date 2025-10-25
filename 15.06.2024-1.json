@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Huang",
+    "age": 55,
+    "address": {
+        "street": "Patel Ranch",
+        "city": "East Jeffrey",
+        "state": "Connecticut",
+        "zip": "74300"
+    },
+    "contact": {
+        "phone": "209.909.3993",
+        "servicePhone": "800177450"
+    },
+    "birthday": "1970-31-05",
+    "ip": "37.144.161.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Carry much benefit rule. Receive information put.\nNetwork example yet Mr real painting with. Consumer the that center respond decision we face.\nDespite glass system less. Here yeah relate let.",
+        "bio": "Degree allow present gun good tonight huge community. Product into way west cost top. Learn identify fight tonight lay inside.\nReceive forget those cultural. Program fight picture capital any."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
