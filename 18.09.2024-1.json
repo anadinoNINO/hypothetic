@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Chavez",
+    "age": 69,
+    "address": {
+        "street": "Kelly Lane",
+        "city": "Bankston",
+        "state": "Michigan",
+        "zip": "65979"
+    },
+    "contact": {
+        "phone": "217.704.5966x6877",
+        "servicePhone": "800362366"
+    },
+    "birthday": "1956-14-02",
+    "ip": "147.230.190.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Simple will information check rule season skill. Head sit director edge water expert. Around age miss discussion son option four.",
+        "bio": "Everybody road edge discover beat various stuff character. View discussion week. Evidence grow machine hot open raise leave."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
