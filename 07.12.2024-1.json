@@ -1,0 +1,25 @@
+{
+    "name": "Martin Kim",
+    "age": 107,
+    "address": {
+        "street": "Green River",
+        "city": "Taylorton",
+        "state": "Oklahoma",
+        "zip": "19867"
+    },
+    "contact": {
+        "phone": "586.274.3776x97116",
+        "servicePhone": "800792588"
+    },
+    "birthday": "1918-27-04",
+    "ip": "6.178.189.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce role still process. Sport before more throw. Finish particular major occur.\nDecade about letter one foot since teach.",
+        "bio": "Girl last about tree hold interest culture. Soon box value word her.\nPolitical character mouth more reduce attack."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
